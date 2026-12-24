@@ -1,8 +1,8 @@
 <div align="center">
 
-<img src="./assets/profile-banner.svg" alt="MahmmadAyaz Darjada — Backend Development, Software Testing and Open Source" width="100%">
+<img src="./assets/profile-banner.svg" alt="MahmmadAyaz Darjada — Junior Backend Developer, Java, Python and Open Source" width="100%">
 
-Building backend applications and improving software reliability through thoughtful testing.
+Interested in junior backend development roles, building reliable APIs and database-backed applications with Java and Python.
 
 <a href="https://www.linkedin.com/in/ayaz-darjada-b61603244"><img src="https://img.shields.io/badge/LinkedIn-Ayaz_Darjada-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
 <a href="https://github.com/Ayazdarjada"><img src="https://img.shields.io/badge/GitHub-Ayazdarjada-24292f?style=flat-square&logo=github&logoColor=white" alt="GitHub"></a>
@@ -14,9 +14,9 @@ Building backend applications and improving software reliability through thought
 
 - MCA student based in Gujarat, India.
 - Primarily working with Java and Python, alongside REST APIs and databases.
-- Interested in software quality, debugging and test automation.
+- Interested in backend engineering, API design and application development.
 - Learning through personal projects and open-source contributions.
-- Open to employment, paid internships and professional collaborations.
+- Seeking junior backend developer roles, paid internships and professional collaborations.
 
 ## Featured projects
 
@@ -57,15 +57,11 @@ Building backend applications and improving software reliability through thought
 
 REST APIs · SQL
 
-**Testing and quality assurance**
-
-<img src="https://img.shields.io/badge/Selenium-2E8555?style=flat-square&logo=selenium&logoColor=white" alt="Selenium"> <img src="https://img.shields.io/badge/JUnit-AC5346?style=flat-square&logo=junit5&logoColor=white" alt="JUnit"> <img src="https://img.shields.io/badge/pytest-2878A8?style=flat-square&logo=pytest&logoColor=white" alt="pytest">
-
-Manual testing · Regression testing · API testing
-
 **Development tools**
 
 <img src="https://skillicons.dev/icons?i=git,github,gradle,vscode&theme=dark" alt="Git, GitHub, Gradle and VS Code">
+
+Supporting skills: JUnit, pytest, Selenium, debugging and software testing.
 
 ## Open-source contributions
 
@@ -91,4 +87,4 @@ Listed in the [Esploro Talent directory](https://github.com/esploro-group/talent
 
 [LinkedIn](https://www.linkedin.com/in/ayaz-darjada-b61603244) · [GitHub](https://github.com/Ayazdarjada) · [Esploro Talent](https://github.com/esploro-group/talent/blob/main/people/ayazdarjada.md)
 
-Open to full-time, part-time, paid internships, freelance and contract opportunities. Remote work preferred; also open to hybrid and on-site roles.
+Open to junior backend development roles, full-time, part-time, paid internships, freelance and contract opportunities. Remote work preferred; also open to hybrid and on-site roles.
