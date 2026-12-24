@@ -67,6 +67,7 @@ Supporting skills: JUnit, pytest, Selenium, debugging and software testing.
 
 | Project | Contribution |
 | --- | --- |
+| [Regulus](https://github.com/esploro-group/regulus) · Java / Spring Boot | Implemented request correlation IDs, strict inbound header validation, MDC cleanup and audit integration, with concurrent request and HTTP integration tests. [PR #361](https://github.com/esploro-group/regulus/pull/361) |
 | [Regulus](https://github.com/esploro-group/regulus) · Java | Fixed locale-dependent A2A task status conversion and added regression tests. [PR #351](https://github.com/esploro-group/regulus/pull/351) |
 | [Regllm](https://github.com/esploro-group/regllm) · Python | Improved export directory validation and added tests to protect existing records. [PR #205](https://github.com/esploro-group/regllm/pull/205) |
 
