@@ -1,41 +1,86 @@
-![MahmmadAyaz Darjada — Backend Development · Software Testing · Open Source](./assets/profile-banner.svg)
+<div align="center">
+
+<img src="./assets/profile-banner.svg" alt="MahmmadAyaz Darjada — Backend Development, Software Testing and Open Source" width="100%">
+
+Building backend applications and improving software reliability through thoughtful testing.
+
+<a href="https://www.linkedin.com/in/ayaz-darjada-b61603244"><img src="https://img.shields.io/badge/LinkedIn-Ayaz_Darjada-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
+<a href="https://github.com/Ayazdarjada"><img src="https://img.shields.io/badge/GitHub-Ayazdarjada-24292f?style=flat-square&logo=github&logoColor=white" alt="GitHub"></a>
+<a href="https://github.com/esploro-group/talent/blob/main/people/ayazdarjada.md"><img src="https://img.shields.io/badge/Esploro-Talent_Profile-267D72?style=flat-square" alt="Esploro Talent"></a>
+
+</div>
 
 ## About me
 
-I'm an MCA student interested in backend engineering, software quality and reliable applications. I primarily work with Java and Python, with an interest in REST APIs, databases and test automation.
+- MCA student based in Gujarat, India.
+- Primarily working with Java and Python, alongside REST APIs and databases.
+- Interested in software quality, debugging and test automation.
+- Learning through personal projects and open-source contributions.
+- Open to employment, paid internships and professional collaborations.
 
-Currently developing my technical skills through personal projects and open-source contributions.
+## Featured projects
 
-## Technical skills
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/Ayazdarjada/ecommerce_php">E-commerce Application</a></h3>
+      <p>Clothing e-commerce application with customer storefront and administrative management.</p>
+      <p><code>PHP</code> <code>MySQL</code></p>
+      <a href="https://github.com/Ayazdarjada/ecommerce_php"><img src="https://img.shields.io/badge/View_source-24292f?style=flat-square&logo=github&logoColor=white" alt="E-commerce source code"></a>
+    </td>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/Ayazdarjada/document-fraud-detection">Document Fraud Detection</a></h3>
+      <p>Personal project exploring document verification and fraud detection.</p>
+      <p><code>Java</code> <code>Spring Boot</code></p>
+      <a href="https://github.com/Ayazdarjada/document-fraud-detection"><img src="https://img.shields.io/badge/View_source-24292f?style=flat-square&logo=github&logoColor=white" alt="Document fraud detection source code"></a>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2" valign="top">
+      <h3><a href="https://github.com/Ayazdarjada/expressBookReview">Book Review REST API</a></h3>
+      <p>IBM Coursera course project featuring JWT authentication and REST endpoints for managing book reviews.</p>
+      <p><code>Node.js</code> <code>Express.js</code> <code>JWT</code></p>
+      <a href="https://github.com/Ayazdarjada/expressBookReview"><img src="https://img.shields.io/badge/View_source-24292f?style=flat-square&logo=github&logoColor=white" alt="Book Review API source code"></a>
+    </td>
+  </tr>
+</table>
 
-| Area | Skills |
-| --- | --- |
-| Languages | Java, Python, SQL, PHP |
-| Backend | REST APIs, Django, MySQL |
-| Testing | Selenium, JUnit, pytest, manual testing |
-| Tools | Git, GitHub, Gradle, VS Code |
+## Technology stack
 
-## Selected projects
+**Programming languages**
 
-**[E-commerce Application](https://github.com/Ayazdarjada/ecommerce_php)** · PHP, MySQL
+<img src="https://skillicons.dev/icons?i=java,py,php,js&theme=dark" alt="Java, Python, PHP and JavaScript">
 
-Clothing e-commerce application with separate administrative and customer functionality.
+**Backend and databases**
 
-**[Document Fraud Detection](https://github.com/Ayazdarjada/document-fraud-detection)** · Java, Spring Boot
+<img src="https://skillicons.dev/icons?i=spring,django,mysql&theme=dark" alt="Spring Boot, Django and MySQL">
 
-Personal project exploring document fraud detection and verification.
+REST APIs · SQL
+
+**Testing and quality assurance**
+
+<img src="https://img.shields.io/badge/Selenium-2E8555?style=flat-square&logo=selenium&logoColor=white" alt="Selenium"> <img src="https://img.shields.io/badge/JUnit-AC5346?style=flat-square&logo=junit5&logoColor=white" alt="JUnit"> <img src="https://img.shields.io/badge/pytest-2878A8?style=flat-square&logo=pytest&logoColor=white" alt="pytest">
+
+Manual testing · Regression testing · API testing
+
+**Development tools**
+
+<img src="https://skillicons.dev/icons?i=git,github,gradle,vscode&theme=dark" alt="Git, GitHub, Gradle and VS Code">
 
 ## Open-source contributions
 
-**[Regulus](https://github.com/esploro-group/regulus)** · Java
+| Project | Contribution |
+| --- | --- |
+| [Regulus](https://github.com/esploro-group/regulus) · Java | Fixed locale-dependent A2A task status conversion and added regression tests. [PR #351](https://github.com/esploro-group/regulus/pull/351) |
+| [Regllm](https://github.com/esploro-group/regllm) · Python | Improved export directory validation and added tests to protect existing records. [PR #205](https://github.com/esploro-group/regllm/pull/205) |
 
-Resolved locale-dependent A2A task status conversion and added regression tests. [Pull request #351](https://github.com/esploro-group/regulus/pull/351) (merged).
+Listed in the [Esploro Talent directory](https://github.com/esploro-group/talent/blob/main/people/ayazdarjada.md).
 
-**[Regllm](https://github.com/esploro-group/regllm)** · Python
+## GitHub activity
 
-Improved export directory validation and added tests to protect existing records. [Pull request #205](https://github.com/esploro-group/regllm/pull/205) (merged).
-
-Also listed in the [Esploro Talent directory](https://github.com/esploro-group/talent/blob/main/people/ayazdarjada.md).
+<div align="center">
+<a href="https://github.com/Ayazdarjada#contribution-activity"><img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Ayazdarjada&theme=github_dark" alt="GitHub contribution activity" width="100%"></a>
+</div>
 
 ## Current interests
 
@@ -44,6 +89,6 @@ Also listed in the [Esploro Talent directory](https://github.com/esploro-group/t
 
 ## Connect
 
-[GitHub](https://github.com/Ayazdarjada) · [Esploro Talent](https://github.com/esploro-group/talent/blob/main/people/ayazdarjada.md)
+[LinkedIn](https://www.linkedin.com/in/ayaz-darjada-b61603244) · [GitHub](https://github.com/Ayazdarjada) · [Esploro Talent](https://github.com/esploro-group/talent/blob/main/people/ayazdarjada.md)
 
-Open to full-time, part-time, internships, freelance and contract opportunities. Remote work preferred; also open to hybrid and on-site roles.
+Open to full-time, part-time, paid internships, freelance and contract opportunities. Remote work preferred; also open to hybrid and on-site roles.
