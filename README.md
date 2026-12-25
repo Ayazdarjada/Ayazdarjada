@@ -5,6 +5,7 @@
 Interested in junior backend development roles, building reliable APIs and database-backed applications with Java and Python.
 
 <a href="https://www.linkedin.com/in/ayaz-darjada-b61603244"><img src="https://img.shields.io/badge/LinkedIn-Ayaz_Darjada-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
+<a href="https://ayaz-darjada.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-Visit_website-6366F1?style=flat-square&logo=vercel&logoColor=white" alt="Portfolio"></a>
 <a href="https://github.com/Ayazdarjada"><img src="https://img.shields.io/badge/GitHub-Ayazdarjada-24292f?style=flat-square&logo=github&logoColor=white" alt="GitHub"></a>
 <a href="https://github.com/esploro-group/talent/blob/main/people/ayazdarjada.md"><img src="https://img.shields.io/badge/Esploro-Talent_Profile-267D72?style=flat-square" alt="Esploro Talent"></a>
 
